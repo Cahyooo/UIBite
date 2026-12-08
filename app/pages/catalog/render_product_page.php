@@ -18,7 +18,7 @@ function render_product_page(): void
 ?>
     <section class="container-app py-9"><a href="<?= e(url('store', ['id' => $product['store_id']])) ?>" class="mb-6 inline-flex items-center gap-1 text-xs font-semibold text-slate-400 hover:text-brand-700"><i data-lucide="arrow-left" class="h-3.5 w-3.5"></i>Kembali ke <?= e($product['store_name']) ?></a>
         <div class="grid gap-8 md:grid-cols-2 md:items-start">
-            <div class="overflow-hidden rounded-3xl border border-slate-200 bg-white p-2 shadow-sm"><?= product_image($product['image_url'], $product['name']) ?></div>
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2"><?= product_image($product['image_url'], $product['name']) ?></div>
             <div class="pt-2"><span class="badge bg-brand-50 text-brand-700"><?= e($product['category_name']) ?></span>
                 <p class="mt-4 text-xs font-bold uppercase tracking-wider text-brand-700"><?= e($product['store_name']) ?></p>
                 <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-950"><?= e($product['name']) ?></h1>

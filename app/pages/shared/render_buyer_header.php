@@ -20,7 +20,7 @@ function render_buyer_header(string $title): void
     </head>
 
     <body class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased">
-        <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+        <header class="sticky top-0 z-40 border-b border-slate-200 bg-white">
             <div class="container-app flex h-[72px] items-center justify-between gap-4">
                 <a href="<?= e(url('home')) ?>" class="flex shrink-0 items-center gap-2.5">
                     <span class="grid h-10 w-10 place-items-center rounded-xl bg-brand-600 text-white shadow-sm shadow-brand-600/20"><i data-lucide="utensils" class="h-5 w-5"></i></span>

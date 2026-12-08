@@ -30,7 +30,7 @@ function render_seller_start(string $title, string $active): void
             <aside id="seller-sidebar" class="fixed inset-y-0 left-0 z-50 flex w-[260px] -translate-x-full flex-col bg-slate-950 px-4 pb-5 pt-6 text-white transition-transform lg:static lg:translate-x-0">
                 <a href="<?= e(url('seller.dashboard')) ?>" class="mb-9 flex items-center gap-2.5 px-2">
                     <span class="grid h-10 w-10 place-items-center rounded-xl bg-brand-500"><i data-lucide="utensils" class="h-5 w-5"></i></span>
-                    <span class="text-xl font-extrabold tracking-tight">UI<span class="text-blue-400">Bite</span><span class="block text-[10px] font-bold uppercase tracking-[.2em] text-slate-500">Seller workspace</span></span>
+                    <span class="text-xl font-extrabold tracking-tight">UI<span class="text-brand-300">Bite</span><span class="block text-[10px] font-bold uppercase tracking-[.2em] text-slate-500">Seller workspace</span></span>
                 </a>
                 <p class="mb-3 px-3 text-[10px] font-bold uppercase tracking-[.18em] text-slate-500">Workspace</p>
                 <nav class="space-y-1">
@@ -39,7 +39,7 @@ function render_seller_start(string $title, string $active): void
                     <?php endforeach; ?>
                 </nav>
                 <div class="mt-auto rounded-xl border border-white/10 bg-white/5 p-3.5">
-                    <div class="mb-2 flex items-center gap-2 text-xs font-bold text-white"><i data-lucide="graduation-cap" class="h-4 w-4 text-blue-400"></i> UIBite Campus</div>
+                    <div class="mb-2 flex items-center gap-2 text-xs font-bold text-white"><i data-lucide="graduation-cap" class="h-4 w-4 text-brand-300"></i> UIBite Campus</div>
                     <p class="text-xs leading-relaxed text-slate-400">Kelola menu dan pesanan tenant kantin kampus dalam satu tempat.</p>
                 </div>
                 <a href="<?= e(url('home')) ?>" class="sidebar-link mt-3"><i data-lucide="external-link" class="h-[18px] w-[18px]"></i>Lihat marketplace</a>
@@ -47,7 +47,7 @@ function render_seller_start(string $title, string $active): void
             </aside>
             <div id="seller-sidebar-overlay" class="fixed inset-0 z-40 hidden bg-slate-950/40 lg:hidden" onclick="toggleSellerSidebar(false)"></div>
             <div class="min-w-0 flex-1">
-                <header class="sticky top-0 z-30 flex h-[68px] items-center justify-between border-b border-slate-200 bg-white/95 px-4 backdrop-blur sm:px-7">
+                <header class="sticky top-0 z-30 flex h-[68px] items-center justify-between border-b border-slate-200 bg-white px-4 sm:px-7">
                     <div class="flex items-center gap-3"><button onclick="toggleSellerSidebar(true)" class="grid h-9 w-9 place-items-center rounded-lg border border-slate-200 text-slate-600 lg:hidden"><i data-lucide="menu" class="h-4 w-4"></i></button>
                         <div>
                             <p class="text-xs font-medium text-slate-400">Seller workspace</p>

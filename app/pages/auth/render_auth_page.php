@@ -6,12 +6,11 @@ function render_auth_page(string $mode): void
                 render_buyer_header($isRegister ? 'Buat akun' : 'Masuk');
 ?>
     <section class="container-app flex min-h-[calc(100vh-180px)] items-center justify-center py-12">
-        <div class="grid w-full max-w-4xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl shadow-slate-900/5 md:grid-cols-2">
+        <div class="grid w-full max-w-4xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md shadow-slate-900/5 md:grid-cols-2">
             <div class="relative hidden flex-col justify-between overflow-hidden bg-slate-950 p-9 text-white md:flex">
-                <div class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-500/30 blur-3xl"></div>
                 <div class="relative">
                     <div class="flex items-center gap-2"><span class="grid h-10 w-10 place-items-center rounded-xl bg-brand-500"><i data-lucide="utensils" class="h-5 w-5"></i></span><span class="text-xl font-extrabold">UIBite</span></div>
-                    <h2 class="mt-16 text-3xl font-extrabold leading-tight">Makan enak, <span class="text-blue-400">tanpa antre.</span></h2>
+                    <h2 class="mt-16 text-3xl font-extrabold leading-tight">Makan enak, <span class="text-brand-300">tanpa antre.</span></h2>
                     <p class="mt-4 text-sm leading-7 text-slate-300">Pesan menu favorit dari tenant kantin kampus dan ambil saat sudah siap.</p>
                 </div>
                 <div class="relative rounded-2xl border border-white/10 bg-white/5 p-4">
