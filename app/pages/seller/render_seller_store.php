@@ -11,7 +11,7 @@ function render_seller_store(): void
         <h2 class="mt-1 text-2xl font-extrabold tracking-tight">Pengaturan toko</h2>
         <p class="mt-1 text-sm text-slate-500">Informasi ini akan ditampilkan pada marketplace UIBite.</p>
     </div>
-    <form method="post" action="<?= e(url('seller.store.update')) ?>" class="card max-w-3xl p-5 sm:p-7"><?= csrf_field() ?><div class="mb-6 flex items-center gap-4 rounded-2xl bg-slate-50 p-4"><span class="grid h-14 w-14 place-items-center rounded-2xl bg-brand-100 text-brand-700"><i data-lucide="store" class="h-7 w-7"></i></span>
+    <form method="post" action="<?= e(url('seller.store.update')) ?>" class="card max-w-full p-5 sm:p-7"><?= csrf_field() ?><div class="mb-6 flex items-center gap-4 rounded-2xl bg-slate-50 p-4"><span class="grid h-14 w-14 place-items-center rounded-2xl bg-brand-100 text-brand-700"><i data-lucide="store" class="h-7 w-7"></i></span>
             <div>
                 <p class="text-xs font-bold uppercase tracking-wider text-brand-700">Tenant UIB</p>
                 <h3 class="text-lg font-extrabold text-slate-900"><?= e($store['name']) ?></h3>
