@@ -79,7 +79,7 @@ DB_PASS=""
 
 - `APP_URL` boleh dikosongkan jika aplikasi dijalankan dari PHP built-in server dengan document root `public`.
 - Jika menggunakan XAMPP dan folder proyek berada di `htdocs/UIBite`, gunakan `APP_URL="/UIBite/public"`.
-- `APP_PUBLIC_URL` opsional. Isi hanya jika ingin mengaktifkan akses dari perangkat lain di jaringan yang sama (contoh `http://192.168.1.10:8000`) agar QR pickup bisa discan dari HP seller. Jika dikosongkan, aplikasi tetap berjalan lokal di `localhost`.
+- `APP_PUBLIC_URL` adalah alamat publik aplikasi untuk tautan QR pickup. Kosongkan agar QR menggunakan host dari request saat ini (misalnya `localhost` untuk penggunaan privat lokal). Isi dengan URL HTTPS publik hanya jika memang ingin QR bisa dibuka dari internet.
 - Pastikan extension `pdo_mysql` aktif di `php.ini`.
 
 ## 5. Install dan build Tailwind CSS CLI
@@ -107,17 +107,7 @@ Dari root folder UIBite:
 php -S localhost:8000 -t public
 ```
 
-Default di atas hanya membuka akses lokal (komputer ini saja):
-
-```text
-http://localhost:8000
-```
-
-Jika sewaktu-waktu ingin mengaktifkan akses LAN lagi untuk scan QR dari perangkat lain, isi `APP_PUBLIC_URL` lalu jalankan:
-
-```bash
-php -S 0.0.0.0:8000 -t public
-```
+Server hanya menerima koneksi dari komputer ini. Biarkan `APP_PUBLIC_URL` kosong di `.env` agar tautan QR juga tetap menggunakan alamat lokal.
 
 Alternatif XAMPP: letakkan folder di `htdocs`, import SQL, atur `APP_URL` di `.env`, lalu buka `http://localhost/UIBite/public`.
 

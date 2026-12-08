@@ -3,7 +3,7 @@
 function product_card(array $product): void
             {
 ?>
-    <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition duration-200 hover:-translate-y-1 hover:border-brand-200 hover:shadow-lg hover:shadow-slate-900/5">
+    <article class="product-card group overflow-hidden rounded-2xl border transition duration-200">
         <a href="<?= e(url('product', ['id' => $product['id']])) ?>" class="relative block overflow-hidden bg-slate-100">
             <?= product_image($product['image_url'] ?? null, $product['name']) ?>
             <span class="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-bold text-slate-600 shadow-sm"><?= e($product['category_name'] ?? 'Menu') ?></span>
