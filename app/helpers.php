@@ -46,14 +46,6 @@ function absolute_url(string $route = 'home', array $params = []): string
     return $scheme . '://' . $host . url($route, $params);
 }
 
-/**
- * True when pickup QR links use an explicitly configured public address.
- */
-function is_cross_device_url_ready(): bool
-{
-    return trim((string) env('APP_PUBLIC_URL', '')) !== '';
-}
-
 function asset(string $path): string
 {
     return base_url() . '/assets/' . ltrim($path, '/');

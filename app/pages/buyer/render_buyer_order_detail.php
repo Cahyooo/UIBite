@@ -49,7 +49,7 @@ function render_buyer_order_detail(): void
                             <img src="<?= e($pickupQrImageUrl) ?>" alt="QR pickup <?= e($order['order_code']) ?>" class="mx-auto mt-3 h-44 w-44 rounded-lg border border-slate-100 bg-white p-2">
                             <p class="mt-3 text-[11px] font-mono font-bold tracking-widest text-slate-500"><?= e($order['pickup_code']) ?></p>
                         </div>
-                        <p class="mt-2 text-center text-[11px] text-emerald-700">Halaman ini menyegarkan diri secara berkala, status akan berubah otomatis setelah QR berhasil discan.</p><?php if (!is_cross_device_url_ready()): ?><div class="mt-3 rounded-lg border border-amber-200 bg-amber-50 p-3 text-[11px] leading-5 text-amber-800"><strong>Perhatian:</strong> QR pickup belum memakai alamat internet publik. Atur <code>APP_PUBLIC_URL</code> di <code>.env</code> ke URL HTTPS yang dapat dibuka dari jaringan seluler (domain hosting atau URL tunnel). Alamat localhost/IP Wi-Fi hanya bisa dijangkau secara lokal.</div><?php endif; ?>
+                        <p class="mt-2 text-center text-[11px] text-emerald-700">Halaman ini menyegarkan diri secara berkala, status akan berubah otomatis setelah QR berhasil discan.</p>
                         </div>
                     <script>
                         // Pesanan masih menunggu pickup: segarkan halaman secara berkala

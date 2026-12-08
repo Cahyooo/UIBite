@@ -27,7 +27,7 @@ function render_seller_start(string $title, string $active): void
 
     <body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
         <div class="min-h-screen lg:flex">
-            <aside id="seller-sidebar" class="fixed inset-y-0 left-0 z-50 flex w-[260px] -translate-x-full flex-col bg-slate-950 px-4 pb-5 pt-6 text-white transition-transform lg:static lg:translate-x-0">
+            <aside id="seller-sidebar" class="fixed inset-y-0 left-0 z-50 flex w-[260px] -translate-x-full flex-col overflow-y-auto bg-slate-950 px-4 pb-5 pt-6 text-white transition-transform lg:sticky lg:top-0 lg:bottom-auto lg:h-screen lg:self-start lg:translate-x-0">
                 <a href="<?= e(url('seller.dashboard')) ?>" class="mb-9 flex items-center gap-2.5 px-2">
                     <span class="grid h-10 w-10 place-items-center rounded-xl bg-brand-500"><i data-lucide="utensils" class="h-5 w-5"></i></span>
                     <span class="text-xl font-extrabold tracking-tight">UI<span class="text-brand-300">Bite</span><span class="block text-[10px] font-bold uppercase tracking-[.2em] text-slate-500">Seller workspace</span></span>
